@@ -1,0 +1,111 @@
+{
+  "bit_depth": 8,
+  "factors": {
+    "blur": [
+      0,
+      0.8
+    ],
+    "connectivity": [
+      "LONG_CONTOUR",
+      "SHORT_FRAGMENTS",
+      "ISOLATED_POINTS"
+    ],
+    "contrast": [
+      64,
+      192
+    ],
+    "geometry": [
+      "STEP",
+      "CIRCLE",
+      "ELLIPSE",
+      "CORNER",
+      "T_JUNCTION",
+      "CURVE",
+      "PAIRED_EDGES",
+      "TEXTURE"
+    ],
+    "noise_family": [
+      "GAUSSIAN",
+      "POISSON",
+      "SALT_AND_PEPPER",
+      "SPECKLE"
+    ],
+    "noise_level": [
+      0.02,
+      0.1
+    ],
+    "orientation": [
+      0,
+      45,
+      90,
+      135
+    ],
+    "replicate": [
+      0,
+      1
+    ],
+    "scale": [
+      2,
+      4
+    ]
+  },
+  "image_shape": [
+    16,
+    16
+  ],
+  "methods": {
+    "CANNY": {
+      "AP": "BINARY_OUTPUT",
+      "high": 0.2,
+      "low": 0.1,
+      "mode": "reflect",
+      "sigma": 1
+    },
+    "SOBEL": {
+      "mode": "reflect",
+      "threshold": 0.1
+    },
+    "exact": "B3 six methods"
+  },
+  "operating_point": {
+    "J": 3,
+    "coverage": "1/2",
+    "floor": "OFF",
+    "sign": "OFF",
+    "threshold": "1/4",
+    "weights": [
+      1,
+      2,
+      3
+    ]
+  },
+  "packages": {
+    "jsonschema": "4.25.1",
+    "numpy": "2.5.0",
+    "scikit-image": "0.25.2",
+    "scipy": "1.16.1"
+  },
+  "python": "3.13.13",
+  "reason": "New scenes unregistered in frozen A6; no E-H1 or E-H2 confirmatory decision.",
+  "reporting_class": "EXPLORATORY",
+  "schema": "E1_PRE_EXECUTION_DESIGN_V1",
+  "seed_namespace": "E1_SCENE_V1",
+  "upstream": {
+    "algorithm_spec.md": "2e9c7eb28185d9d3c109eb1faeb616bfeb228ae97dcde1417a7e4bd2ae126651",
+    "artifacts/a1_0_source_register.json": "1b9d456785c9b6059504b8fcfb74f585532cf677af1142741fe36009834ce5ed",
+    "artifacts/a4_result_row.schema.json": "a7dbffd4cdae85e74dbf49d0a422ad208e11adeed0c2e2cb8396cc6be7513c81",
+    "artifacts/a4_result_row_example.json": "bb628c0ec9fd0bec8eb5670dfb35126f088855bda7909868961d24490ba38bf3",
+    "artifacts/a5_artifact_manifest.json": "284de9752f08ce01e11f4314c93a0fc9ef1dffc011906163e259797a60170cfa",
+    "artifacts/a5_statistical_analysis_plan.json": "4071005616cd054602ca21852b15ac25007d4671e5119ac56ea4b8963d306733",
+    "artifacts/a6_dataset_census.json": "69aa7f2536c6fdbf93e24c9a9008459c40c8894f759073fbf3c89fced8218445",
+    "artifacts/a6_dataset_registry.json": "b7f4e8091bb8a7406a19e3cd55daca7c9ee848c7d74f19a4d6f9e652992895e7",
+    "artifacts/a7_development_pilot.json": "af47068c25be6aad4c57ce895c23e698cdcad37939ea2e0f83938c30b0998a29",
+    "artifacts/d7_independent_review.json": "a71ba0931df0bd9009d1093c50926fb10bc5c5327ff057dcee795ab088966d4f",
+    "d7_independent_review.md": "673affdfffa0e92e54581833c8ed806434e3ebb42ed2e1a7956e851033344f3a",
+    "quantum_cross_scale_wavelet_maxima_search_research_plan.md": "e0272a700ab59b310f721a580c3f7236de9425c70021bd32aec846e6c63a2400",
+    "scripts/b1_bit_exact_response.py": "72ea504a4af63b320158ef8966b709a74303dc3c979d802f8be9dee644770212",
+    "scripts/b2_exact_maxima_chain.py": "f5f3320885376bb71bd1637cfcae3279e050491b72f8b09423a55c7879e2e900",
+    "scripts/b3_classical_multiscale_baselines.py": "d2a359f97ebe7cdffb9f9326c68434919ed0948c5cc5e30d419b0694ab9bc3f8",
+    "statistical_analysis_plan.md": "d339dff8c0cc24aa7ce706054b3ac44308194b0eae728848433694e0a3f2efe5"
+  }
+}

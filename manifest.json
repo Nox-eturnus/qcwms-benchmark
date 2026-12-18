@@ -1,0 +1,400 @@
+{
+  "e1_provenance_only": [
+    "artifacts/a5_artifact_manifest.json",
+    "artifacts/a5_statistical_analysis_plan.json",
+    "artifacts/a6_dataset_census.json",
+    "artifacts/a6_dataset_registry.json",
+    "artifacts/a7_development_pilot.json",
+    "artifacts/d7_independent_review.json",
+    "d7_independent_review.md",
+    "quantum_cross_scale_wavelet_maxima_search_research_plan.md",
+    "statistical_analysis_plan.md"
+  ],
+  "files": [
+    {
+      "bytes": 70,
+      "category": "configuration",
+      "path": ".gitattributes",
+      "sha256": "1e107ce57692805967844feec26c51dd5b0f14859ebc2eedaa9793baf78e9d1f"
+    },
+    {
+      "bytes": 62,
+      "category": "configuration",
+      "path": ".gitignore",
+      "sha256": "1aa82cc3320d30c387399ee510059e98c39a2b9f7cf8ecb3f2f1d1cb894ae30a"
+    },
+    {
+      "bytes": 2538,
+      "category": "documentation",
+      "path": "README.md",
+      "sha256": "5f89e0e70c14097dfb36be0c2d50483ab7e6eaa09e49cbc3b10ad1aa4a5dc26f"
+    },
+    {
+      "bytes": 5982,
+      "category": "evidence",
+      "path": "reference/a0_1_support_query_arithmetic.md",
+      "sha256": "67cf23fd75f3953560d5a97937c6293fc74cc63f64785589c9e24734d4e507fe"
+    },
+    {
+      "bytes": 5898,
+      "category": "evidence",
+      "path": "reference/a0_2_asymptotic_family_derivation.md",
+      "sha256": "a980cb5fff3503cd5c5cb976d42b5316f26c27a32cd67bb8615ecc9e60349ebd"
+    },
+    {
+      "bytes": 5404,
+      "category": "evidence",
+      "path": "reference/a0_3_first_crossover_arithmetic.md",
+      "sha256": "89627a88b68eacf598574b4c0359231196ce341c297c5848f17fb37f1cd1a7a9"
+    },
+    {
+      "bytes": 5323,
+      "category": "evidence",
+      "path": "reference/a0_viability.md",
+      "sha256": "4f786d971a5419263e8c54bfe2f626e2a41d872fa09c454a621022f68df7a199"
+    },
+    {
+      "bytes": 64715,
+      "category": "specification",
+      "path": "reference/algorithm_spec.md",
+      "sha256": "2e9c7eb28185d9d3c109eb1faeb616bfeb228ae97dcde1417a7e4bd2ae126651"
+    },
+    {
+      "bytes": 3000,
+      "category": "evidence",
+      "path": "reference/artifacts/a0_1_support_query_arithmetic.csv",
+      "sha256": "957111410bd0965821eb44f9644b2535b227f9d9e3ba050410d63f51d9a8ae1d"
+    },
+    {
+      "bytes": 23838,
+      "category": "evidence",
+      "path": "reference/artifacts/a0_1_support_query_arithmetic.json",
+      "sha256": "0bc98e954085063a7cb2fb4c0892dd0e999d1f45e55eb8c3ce64995e1988739c"
+    },
+    {
+      "bytes": 13786,
+      "category": "evidence",
+      "path": "reference/artifacts/a0_2_asymptotic_family_derivation.json",
+      "sha256": "93aae99a9f5153aa0acca98788280ad0311d99d227b841c7809e182ad594f8e2"
+    },
+    {
+      "bytes": 3307645,
+      "category": "evidence",
+      "path": "reference/artifacts/a0_3_first_crossover_arithmetic.csv",
+      "sha256": "c9fea3b5ed853e747a47d7db9c724b5c7786f4a88308714325a2bf349511f657"
+    },
+    {
+      "bytes": 7358113,
+      "category": "evidence",
+      "path": "reference/artifacts/a0_3_first_crossover_arithmetic.json",
+      "sha256": "9d780f857e1820b1ca7b42127191182ad3f022cdf884783525875088b3c840bd"
+    },
+    {
+      "bytes": 8840708,
+      "category": "evidence",
+      "path": "reference/artifacts/a0_4_viability_map.csv",
+      "sha256": "4020d39907f29c82623c2acf5c17d69a2e6d282aa4d7afd0ccff57d0fa186225"
+    },
+    {
+      "bytes": 22191478,
+      "category": "evidence",
+      "path": "reference/artifacts/a0_4_viability_map.json",
+      "sha256": "f7f5dc48ebb85b7dd92ea7595a53aac985efa9324a56393a8ea0d7379047446b"
+    },
+    {
+      "bytes": 81944,
+      "category": "provenance",
+      "path": "reference/artifacts/a1_0_source_register.json",
+      "sha256": "1b9d456785c9b6059504b8fcfb74f585532cf677af1142741fe36009834ce5ed"
+    },
+    {
+      "bytes": 9040412,
+      "category": "evidence",
+      "path": "reference/artifacts/a2_predicate_fixtures.json",
+      "sha256": "2b0d8170e9255c1be845c375ab6b79ef73a393a6897f512eeb6439bdf9c20cac"
+    },
+    {
+      "bytes": 1564,
+      "category": "provenance",
+      "path": "reference/artifacts/a4_artifact_manifest.json",
+      "sha256": "43b2e57bdf4cbc39d8a17e8d4a5a94e0a494ef4b426279d7f16388567418d9f4"
+    },
+    {
+      "bytes": 18087,
+      "category": "schema",
+      "path": "reference/artifacts/a4_result_row.schema.json",
+      "sha256": "a7dbffd4cdae85e74dbf49d0a422ad208e11adeed0c2e2cb8396cc6be7513c81"
+    },
+    {
+      "bytes": 2500,
+      "category": "schema",
+      "path": "reference/artifacts/a4_result_row_example.json",
+      "sha256": "bb628c0ec9fd0bec8eb5670dfb35126f088855bda7909868961d24490ba38bf3"
+    },
+    {
+      "bytes": 9996575,
+      "category": "evidence",
+      "path": "reference/artifacts/c6_clean_phase_oracle.json",
+      "sha256": "0504d3273110e7810b9c7c8c64d66d8b14b548a954c5a36d6cb796aaea072af5"
+    },
+    {
+      "bytes": 13129707,
+      "category": "evidence",
+      "path": "reference/artifacts/d5_crossover.json",
+      "sha256": "bc179b7e7c1060b0972f786c6956c153fb97aa4b1483257a26577a9763d61438"
+    },
+    {
+      "bytes": 405786,
+      "category": "evidence",
+      "path": "reference/artifacts/e1_synthetic/scene_000.jsonl.gz",
+      "sha256": "666564f423ceac56af7317fea92608ca0b4eb5b34e0136c573fdd88f547f4d2b"
+    },
+    {
+      "bytes": 480783,
+      "category": "evidence",
+      "path": "reference/artifacts/e1_synthetic/scene_001.jsonl.gz",
+      "sha256": "2f1f592bfca419e6f85591d3240dc1251b1defd216643c4e2c592aaea420e5bf"
+    },
+    {
+      "bytes": 3297,
+      "category": "baseline_config",
+      "path": "reference/artifacts/e1_synthetic_design.json",
+      "sha256": "9bfe5b4e5465791c72db4b9710b07840d2ddb7e3a0675b5dc82edb3d51890b89"
+    },
+    {
+      "bytes": 189933,
+      "category": "evidence",
+      "path": "reference/artifacts/e1_synthetic_study.json",
+      "sha256": "b55a298d9a4201dcc1f4973172f6610c1a69f4e4a1a5a193cf89db6b4dae4d9c"
+    },
+    {
+      "bytes": 23119,
+      "category": "specification",
+      "path": "reference/claim_spec.md",
+      "sha256": "c801e6ef1fa44bdf4e6d8d99b63d9d1fbc4954629960a4babacc2c6c55ca013a"
+    },
+    {
+      "bytes": 3771,
+      "category": "figures",
+      "path": "reference/figures.py",
+      "sha256": "06ecffd161691dda3497001ddc378638609c73f8b7aa0a6f6b1d632a159230d3"
+    },
+    {
+      "bytes": 35742,
+      "category": "specification",
+      "path": "reference/provenance_spec.md",
+      "sha256": "8cb9c4745dc22b9f5af00152a6615e82b0527d1c6049614d1e5db9c7e7752b0a"
+    },
+    {
+      "bytes": 10018,
+      "category": "replay",
+      "path": "reference/replay.py",
+      "sha256": "65d8d958ac44b3aa9b38a2b6469915f8409ffdf43ee86ede8270b52d4285e10b"
+    },
+    {
+      "bytes": 17051,
+      "category": "arithmetic",
+      "path": "reference/scripts/a0_1_support_query_arithmetic.py",
+      "sha256": "387afb533a5cec779ac1a0493f5d4da07a0cfc97408629e3ef6618441ce25581"
+    },
+    {
+      "bytes": 29115,
+      "category": "arithmetic",
+      "path": "reference/scripts/a0_2_asymptotic_family_derivation.py",
+      "sha256": "95e64e542746a4d2b2d368244c21a512a28a85c00ee278d5916b504cde5dd1cc"
+    },
+    {
+      "bytes": 31818,
+      "category": "arithmetic",
+      "path": "reference/scripts/a0_3_first_crossover_arithmetic.py",
+      "sha256": "b387a491223b73924d3daeb40e7d058a9fbe3d8e0cb5503d20e6535d37c3cd59"
+    },
+    {
+      "bytes": 40640,
+      "category": "arithmetic",
+      "path": "reference/scripts/a0_4_viability_map.py",
+      "sha256": "4092d1c9dd8352f5512621226164da76dbaf9d67d6f91ac30352c9a83a8dfc19"
+    },
+    {
+      "bytes": 126448,
+      "category": "schema",
+      "path": "reference/scripts/a4_provenance_schema.py",
+      "sha256": "87da9660b31529c22d67129aff97383546d7597293e110aed3d356faf818affe"
+    },
+    {
+      "bytes": 15438,
+      "category": "classical",
+      "path": "reference/scripts/b1_bit_exact_response.py",
+      "sha256": "72ea504a4af63b320158ef8966b709a74303dc3c979d802f8be9dee644770212"
+    },
+    {
+      "bytes": 25390,
+      "category": "classical",
+      "path": "reference/scripts/b2_exact_maxima_chain.py",
+      "sha256": "f5f3320885376bb71bd1637cfcae3279e050491b72f8b09423a55c7879e2e900"
+    },
+    {
+      "bytes": 31231,
+      "category": "classical",
+      "path": "reference/scripts/b3_classical_multiscale_baselines.py",
+      "sha256": "d2a359f97ebe7cdffb9f9326c68434919ed0948c5cc5e30d419b0694ab9bc3f8"
+    },
+    {
+      "bytes": 96906,
+      "category": "classical",
+      "path": "reference/scripts/b4_structure_exploiting_cram.py",
+      "sha256": "18c3b19c8a0c95c522d0fa9f42585d20b103891517c39c27d86a369404a1717f"
+    },
+    {
+      "bytes": 47904,
+      "category": "circuits",
+      "path": "reference/scripts/c1_image_oracle.py",
+      "sha256": "a4c26f4e8698c6b6630fde227d9e58e35b78c9c5a3ed69c52eebd99f411f1ed0"
+    },
+    {
+      "bytes": 139553,
+      "category": "circuits",
+      "path": "reference/scripts/c2_structured_arithmetic.py",
+      "sha256": "9465799b331f02800b83a164a4e8986e944e90a7ce17722601aa531107996d59"
+    },
+    {
+      "bytes": 104895,
+      "category": "circuits",
+      "path": "reference/scripts/c2_support_arithmetic.py",
+      "sha256": "0dcb7b4a4e23de1ef5ce3df9dba69f4bb4fa2b0e5dbf0fbaab7515d50476b04b"
+    },
+    {
+      "bytes": 134827,
+      "category": "circuits",
+      "path": "reference/scripts/c3_reversible_reuse.py",
+      "sha256": "7196555184e8a6065494e8db9946018680b7f738c6fc24e4e041162621e75c47"
+    },
+    {
+      "bytes": 129151,
+      "category": "circuits",
+      "path": "reference/scripts/c4_local_maximum.py",
+      "sha256": "4ea9889d07d670ff32fb8d2f0ae645a0dded4bb0fe2a7e4970031734135522f2"
+    },
+    {
+      "bytes": 255741,
+      "category": "circuits",
+      "path": "reference/scripts/c4_validation_extension.py",
+      "sha256": "e9a2e3173ed357ade3a667171230d7a0dbf0502e06a8842047625c81e67a59db"
+    },
+    {
+      "bytes": 19384,
+      "category": "circuits",
+      "path": "reference/scripts/c5_cross_scale_chain.py",
+      "sha256": "a64f76f4ef54164a56ebf760187d2f6d0b075ec178ea5b751cfc84ca7f7a42f8"
+    },
+    {
+      "bytes": 19468,
+      "category": "circuits",
+      "path": "reference/scripts/c5_scalable_chain.py",
+      "sha256": "6239ea2937a936dab92ce9a618bd4416a0b6ca980974459643863f426bf75d43"
+    },
+    {
+      "bytes": 6794,
+      "category": "circuits",
+      "path": "reference/scripts/c6_clean_phase_oracle.py",
+      "sha256": "cc8737e2f5be29e83db083a4003e980c38fcb2b8ca1f42afd47edc9a913b508a"
+    },
+    {
+      "bytes": 15134,
+      "category": "circuits",
+      "path": "reference/scripts/c7_exact_resources.py",
+      "sha256": "edb4e93eb8111e7f4d0fd73cf4f991434d7ab752a3ec0064580aef31c68c2c09"
+    },
+    {
+      "bytes": 5583,
+      "category": "replay",
+      "path": "reference/scripts/d1_validation_checkpoint.py",
+      "sha256": "870e748a948bb5e5cac8eb47b813a2e9fb51131ad98848a2c661dd360651725a"
+    },
+    {
+      "bytes": 13205,
+      "category": "replay",
+      "path": "reference/scripts/d3_black_box_theorem.py",
+      "sha256": "2e280cf97ddaa5044eccd4564cfe7fc29be8e19f7b3e6c6711fe6093f2a89235"
+    },
+    {
+      "bytes": 16949,
+      "category": "classical",
+      "path": "reference/scripts/d4_classical_bounds.py",
+      "sha256": "b7e778dd937d9a93194ce26b53815fb5de6664de0cd3ab422f42e88e73414f0a"
+    },
+    {
+      "bytes": 25671,
+      "category": "replay",
+      "path": "reference/scripts/d5_crossover.py",
+      "sha256": "8c131db6f3bee000f8cbbf32ac5600f7bc1f661fe0bd07f85a0c6e004bc4ff9b"
+    },
+    {
+      "bytes": 25590,
+      "category": "synthetic_generator",
+      "path": "reference/scripts/e1_synthetic_study.py",
+      "sha256": "831eebac4fadc346fb83f862b941ee67db5548e27cf632e918d87c6be63516d1"
+    },
+    {
+      "bytes": 17929,
+      "category": "circuits",
+      "path": "reference/scripts/validate_c5_chain.py",
+      "sha256": "f8eb3a329583394cbbae5a574ad80a515617c15803bd00282b33c8c9186eb30b"
+    },
+    {
+      "bytes": 8583,
+      "category": "circuits",
+      "path": "reference/scripts/validate_c5_scalable.py",
+      "sha256": "fc4652a9f5917df74cdd75dfb8849ba043d0228bb8675b0f8762f9d16f6f31eb"
+    },
+    {
+      "bytes": 14259,
+      "category": "circuits",
+      "path": "reference/scripts/validate_c6_oracle.py",
+      "sha256": "e2b884e783c8d1d55d4b6059f17788ce64dc9e0e6ce8c4cc561d5e1f0c142a2e"
+    },
+    {
+      "bytes": 59926,
+      "category": "tests",
+      "path": "reference/tests/test_a2_algorithm_spec.py",
+      "sha256": "ea28c26a217100c22a3633c8d7814ac5542022ff92f5feaeaa4af9a0127e6f8f"
+    },
+    {
+      "bytes": 61310,
+      "category": "tests",
+      "path": "reference/tests/test_b1_bit_exact_response.py",
+      "sha256": "9e2de3993bc1f9bbd7c6148ff2939fc6c6a0763fd9376e179fad461a849a6cc8"
+    },
+    {
+      "bytes": 91840,
+      "category": "tests",
+      "path": "reference/tests/test_b2_exact_maxima_chain.py",
+      "sha256": "a20bd1a72cf9b07386d0771c538725784013fe914b2b09c6b84c120973f4a2cb"
+    },
+    {
+      "bytes": 57074,
+      "category": "tests",
+      "path": "reference/tests/test_b3_classical_multiscale_baselines.py",
+      "sha256": "9e109c815acafd9715dbc1affa37275b2fa67cda60ecca2d69693a262667f2cc"
+    },
+    {
+      "bytes": 9414,
+      "category": "tests",
+      "path": "reference/tests/test_c6_clean_phase_oracle.py",
+      "sha256": "3a4831ccf8ceb86af50b0ce88328aa79c50c6f1561cd08c32957fe1a2ef72406"
+    },
+    {
+      "bytes": 329,
+      "category": "command",
+      "path": "reproduce.py",
+      "sha256": "b563e6cd237b59e8337ea1a3d14986107b97ce8e54e4fc8b5eba51f8c041342d"
+    },
+    {
+      "bytes": 4091,
+      "category": "environment",
+      "path": "requirements.txt",
+      "sha256": "638c02295c8a5ec6570b754a72fab70109899ae5e464f1a6a7bf2e9893afe643"
+    }
+  ],
+  "schema": "QCWMS_BENCHMARK_V1"
+}

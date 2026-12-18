@@ -1,0 +1,443 @@
+{
+  "accounting_model_status": {
+    "a2_geometry_and_schedule_frozen": false,
+    "actual_cost_status": "not frozen actual oracle costs",
+    "cached_constant_warning": "Cached constants are sensitivity/model estimates, not frozen actual cached-circuit costs. A2 must prove support geometry, displacement, and a realizable reversible scheduling before actual cached-circuit constants can be established.",
+    "closed_forms_exact_within_model": true,
+    "frozen_actual_oracle_costs": false,
+    "manuscript_grade": false,
+    "name": "A0.1 conservative sensitivity/accounting model",
+    "quality_status": "not manuscript-grade",
+    "scope_note": "Raw and cached Theta exponents are valid within this model; no A2 geometry or reversible schedule is frozen by A0.2."
+  },
+  "assumptions": [
+    "Fixed b means queried data bits equal b * Q_P and have the same N exponent as Q_P.",
+    "Fixed cache/displacement policy changes constants, not the Q_P exponent.",
+    "Raw and cached A0.1 model closed forms include exact clean compute/uncompute within the model.",
+    "H and V orientation multiplicity is preserved; the factor two for clean uncomputation is retained.",
+    "No cross-scale nesting is assumed.",
+    "Arithmetic and gate costs remain separate from image-query counts."
+  ],
+  "formulas": {
+    "AF-1": "J = J0 = O(1), N -> infinity",
+    "AF-2": "s_max = Theta(min(H,W)), J = Theta(log2(min(H,W)))",
+    "AF-3": "s_max = Theta(N^(alpha/2)), J = (alpha/2) log2 N + O(1)",
+    "DISJOINT_LIMIT": "Q_P_disjoint(J) = (40/3)(4^J - 1)",
+    "HALF_SUPPORT": "Q_P_half(J) = 8(4^J - 1)",
+    "RAW": "Q_P_raw(J) = 16(4^J - 1)",
+    "UNIT": "Q_P_unit(J) = (8/3)(4^J - 1) + 16(2^J - 1)",
+    "queried_data_bits": "b * Q_P",
+    "s_max": "2^J"
+  },
+  "phase": "A0.2",
+  "policy_constants": {
+    "DISJOINT_LIMIT": {
+      "exponent": "Theta(4^J) for fixed policy",
+      "leading_constant_of_4_to_J": "40/3",
+      "lower_order_term": "constant term only",
+      "theta_proof_certificate": {
+        "certificate_helper": "verify_theta_certificate(J, policy)",
+        "limit": {
+          "denominator": 3,
+          "numerator": 40,
+          "text": "40/3"
+        },
+        "lower_bound": "10 * 4^J <= Q_P(J)",
+        "lower_constant": {
+          "denominator": 1,
+          "numerator": 10,
+          "text": "10"
+        },
+        "normalized_ratio": "(40/3)(1 - 4^-J)",
+        "upper_bound": "Q_P(J) <= 40/3 * 4^J",
+        "upper_constant": {
+          "denominator": 3,
+          "numerator": 40,
+          "text": "40/3"
+        },
+        "valid_for": {
+          "J_min": 1,
+          "domain": "all integers J >= 1"
+        }
+      }
+    },
+    "HALF_SUPPORT": {
+      "exponent": "Theta(4^J) for fixed policy",
+      "leading_constant_of_4_to_J": "8",
+      "lower_order_term": "constant term only",
+      "theta_proof_certificate": {
+        "certificate_helper": "verify_theta_certificate(J, policy)",
+        "limit": {
+          "denominator": 1,
+          "numerator": 8,
+          "text": "8"
+        },
+        "lower_bound": "6 * 4^J <= Q_P(J)",
+        "lower_constant": {
+          "denominator": 1,
+          "numerator": 6,
+          "text": "6"
+        },
+        "normalized_ratio": "8(1 - 4^-J)",
+        "upper_bound": "Q_P(J) <= 8 * 4^J",
+        "upper_constant": {
+          "denominator": 1,
+          "numerator": 8,
+          "text": "8"
+        },
+        "valid_for": {
+          "J_min": 1,
+          "domain": "all integers J >= 1"
+        }
+      }
+    },
+    "RAW": {
+      "exponent": "Theta(4^J) for fixed policy",
+      "leading_constant_of_4_to_J": "16",
+      "lower_order_term": "constant term only",
+      "theta_proof_certificate": {
+        "certificate_helper": "verify_theta_certificate(J, policy)",
+        "limit": {
+          "denominator": 1,
+          "numerator": 16,
+          "text": "16"
+        },
+        "lower_bound": "12 * 4^J <= Q_P(J)",
+        "lower_constant": {
+          "denominator": 1,
+          "numerator": 12,
+          "text": "12"
+        },
+        "normalized_ratio": "16(1 - 4^-J)",
+        "upper_bound": "Q_P(J) <= 16 * 4^J",
+        "upper_constant": {
+          "denominator": 1,
+          "numerator": 16,
+          "text": "16"
+        },
+        "valid_for": {
+          "J_min": 1,
+          "domain": "all integers J >= 1"
+        }
+      }
+    },
+    "UNIT": {
+      "exponent": "Theta(4^J) for fixed policy",
+      "leading_constant_of_4_to_J": "8/3",
+      "lower_order_term": "16(2^J - 1)",
+      "theta_proof_certificate": {
+        "certificate_helper": "verify_theta_certificate(J, policy)",
+        "limit": {
+          "denominator": 3,
+          "numerator": 8,
+          "text": "8/3"
+        },
+        "lower_bound": "2 * 4^J <= Q_P(J)",
+        "lower_constant": {
+          "denominator": 1,
+          "numerator": 2,
+          "text": "2"
+        },
+        "lower_order_decay": {
+          "decay_fact": "2^J / 4^J = 2^-J -> 0",
+          "limit": {
+            "denominator": 1,
+            "numerator": 0,
+            "text": "0"
+          },
+          "normalized_term": "16(2^-J - 4^-J)",
+          "term": "16(2^J - 1)"
+        },
+        "normalized_ratio": "(8/3)(1 - 4^-J) + 16(2^-J - 4^-J)",
+        "upper_bound": "Q_P(J) <= 32/3 * 4^J",
+        "upper_constant": {
+          "denominator": 3,
+          "numerator": 32,
+          "text": "32/3"
+        },
+        "valid_for": {
+          "J_min": 1,
+          "domain": "all integers J >= 1"
+        }
+      }
+    }
+  },
+  "registered": {
+    "J": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "bit_depths": [
+      8,
+      12,
+      16
+    ],
+    "cached_policies": [
+      "UNIT",
+      "HALF_SUPPORT",
+      "DISJOINT_LIMIT"
+    ],
+    "policies": [
+      "RAW",
+      "UNIT",
+      "HALF_SUPPORT",
+      "DISJOINT_LIMIT"
+    ],
+    "totals": {
+      "DISJOINT_LIMIT": [
+        40,
+        200,
+        840,
+        3400
+      ],
+      "HALF_SUPPORT": [
+        24,
+        120,
+        504,
+        2040
+      ],
+      "RAW": [
+        48,
+        240,
+        1008,
+        4080
+      ],
+      "UNIT": [
+        24,
+        88,
+        280,
+        920
+      ]
+    }
+  },
+  "resource_separation": {
+    "arithmetic_and_gate_costs": "not folded into Q_P or queried-bit volume",
+    "fixed_b_effect": "same N exponent as Q_P(N)",
+    "growing_b_effect": "multiplicative b(N) factor",
+    "image_queries": "Q_P(N)",
+    "queried_data_bits": "b(N) * Q_P(N)"
+  },
+  "schema_version": 1,
+  "scope": "Asymptotic-family derivation extending A0.1 support/query arithmetic",
+  "theorems": [
+    {
+      "caveats": {
+        "cross_scale_nesting": "not assumed",
+        "growing_bit_depth": "would multiply queried-bit volume by b(N)"
+      },
+      "derivation": {
+        "dominance": "4^J0 is a fixed constant independent of N",
+        "q_p": "Q_P(N) = Q_P(J0; policy)",
+        "queried_bits": "b * Q_P(J0; policy) for fixed b"
+      },
+      "family": "AF-1",
+      "held_fixed": [
+        "bit depth b",
+        "cache/displacement policy",
+        "finite registered scale set and H/V predicate definition"
+      ],
+      "inheritance": {
+        "A0.1": "A0.1 model accounting preserves both H and V orientation paths and exact clean compute/uncompute, and no cross-scale nesting; cached policies change constants, not exponents. The clean-compute/uncompute factor two remains in every policy."
+      },
+      "interpretation": {
+        "description": "AF-1 remains multiscale over a finite set of pixel-scale supports, but is not a scene-relative scale-space limit.",
+        "finite_filter_bank_multiscale": true,
+        "scene_relative_scale_space": false
+      },
+      "limit": {
+        "J": "J0 = O(1) held fixed",
+        "N": "N -> infinity by enlarging the image domain",
+        "s_max": "2^J0 = O(1) held fixed"
+      },
+      "name": "fixed-pixel-scale family",
+      "scaling": {
+        "Q_P": "Theta(1)",
+        "arithmetic_and_gate_costs": "separate from image-query scaling",
+        "queried_data_bits": "Theta(1) for fixed b"
+      }
+    },
+    {
+      "caveats": {
+        "bounded_aspect_ratio_only_for_Theta_N": true,
+        "cross_scale_nesting": "not assumed",
+        "unbounded_aspect_ratio": "For an unbounded aspect-ratio family, min(H,W)^2 = o(HW) = o(N); do not overclaim Theta(N)."
+      },
+      "derivation": {
+        "q_p": "Q_P = Theta(4^J) = Theta(s_max^2) = Theta(min(H,W)^2)",
+        "queried_bits": "b * Q_P for fixed b",
+        "rectangular_family": "Theta(min(H,W)^2) may be o(N)",
+        "square_family": "Theta(min(H,W)^2) = Theta(HW) = Theta(N)"
+      },
+      "family": "AF-2",
+      "held_fixed": [
+        "bit depth b",
+        "cache/displacement policy",
+        "explicit-support A0.1 query accounting and no cross-scale nesting"
+      ],
+      "inheritance": {
+        "A0.1": "A0.1 model accounting preserves both H and V orientation paths and exact clean compute/uncompute, and no cross-scale nesting; cached policies change constants, not exponents. The clean-compute/uncompute factor two remains in every policy."
+      },
+      "limit": {
+        "J": "Theta(log2(min(H,W)))",
+        "image_dimensions": "image dimensions grow with s_max = Theta(min(H,W))",
+        "s_max": "Theta(min(H,W))"
+      },
+      "name": "scene-relative-scale family",
+      "scaling": {
+        "J": "Theta(log2(min(H,W)))",
+        "Q_P": "Theta(min(H,W)^2)",
+        "Q_P_square_or_bounded_aspect_ratio": "Theta(N)",
+        "arithmetic_and_gate_costs": "separate from image-query scaling",
+        "queried_data_bits": "Theta(b * min(H,W)^2)"
+      }
+    },
+    {
+      "caveats": {
+        "alpha_validation": "strictly 0 < alpha < 1",
+        "cross_scale_nesting": "not assumed",
+        "policy_constants": "cached policies change constants, not alpha"
+      },
+      "derivation": {
+        "growing_bit_depth": "If b = b(N), queried bits acquire a multiplicative b(N)",
+        "q_p": "Q_P(N) = Theta(s_max^2) = Theta(N^alpha)",
+        "queried_bits": "b * Q_P(N) for fixed b"
+      },
+      "family": "AF-3",
+      "held_fixed": [
+        "alpha in (0,1)",
+        "bit depth b",
+        "cache/displacement policy",
+        "A0.1 H/V multiplicity, clean uncomputation, and no cross-scale nesting"
+      ],
+      "inheritance": {
+        "A0.1": "A0.1 model accounting preserves both H and V orientation paths and exact clean compute/uncompute, and no cross-scale nesting; cached policies change constants, not exponents. The clean-compute/uncompute factor two remains in every policy."
+      },
+      "limit": {
+        "J": "(alpha/2) log2 N + O(1)",
+        "N": "N -> infinity",
+        "alpha": "fixed 0 < alpha < 1",
+        "s_max": "Theta(N^(alpha/2))"
+      },
+      "name": "intermediate-growth sensitivity family",
+      "scaling": {
+        "Q_P": "Theta(N^alpha)",
+        "arithmetic_and_gate_costs": "separate from image-query scaling",
+        "queried_data_bits": "Theta(N^alpha) for fixed b"
+      }
+    }
+  ],
+  "theta_proof_certificates": {
+    "DISJOINT_LIMIT": {
+      "certificate_helper": "verify_theta_certificate(J, policy)",
+      "limit": {
+        "denominator": 3,
+        "numerator": 40,
+        "text": "40/3"
+      },
+      "lower_bound": "10 * 4^J <= Q_P(J)",
+      "lower_constant": {
+        "denominator": 1,
+        "numerator": 10,
+        "text": "10"
+      },
+      "normalized_ratio": "(40/3)(1 - 4^-J)",
+      "upper_bound": "Q_P(J) <= 40/3 * 4^J",
+      "upper_constant": {
+        "denominator": 3,
+        "numerator": 40,
+        "text": "40/3"
+      },
+      "valid_for": {
+        "J_min": 1,
+        "domain": "all integers J >= 1"
+      }
+    },
+    "HALF_SUPPORT": {
+      "certificate_helper": "verify_theta_certificate(J, policy)",
+      "limit": {
+        "denominator": 1,
+        "numerator": 8,
+        "text": "8"
+      },
+      "lower_bound": "6 * 4^J <= Q_P(J)",
+      "lower_constant": {
+        "denominator": 1,
+        "numerator": 6,
+        "text": "6"
+      },
+      "normalized_ratio": "8(1 - 4^-J)",
+      "upper_bound": "Q_P(J) <= 8 * 4^J",
+      "upper_constant": {
+        "denominator": 1,
+        "numerator": 8,
+        "text": "8"
+      },
+      "valid_for": {
+        "J_min": 1,
+        "domain": "all integers J >= 1"
+      }
+    },
+    "RAW": {
+      "certificate_helper": "verify_theta_certificate(J, policy)",
+      "limit": {
+        "denominator": 1,
+        "numerator": 16,
+        "text": "16"
+      },
+      "lower_bound": "12 * 4^J <= Q_P(J)",
+      "lower_constant": {
+        "denominator": 1,
+        "numerator": 12,
+        "text": "12"
+      },
+      "normalized_ratio": "16(1 - 4^-J)",
+      "upper_bound": "Q_P(J) <= 16 * 4^J",
+      "upper_constant": {
+        "denominator": 1,
+        "numerator": 16,
+        "text": "16"
+      },
+      "valid_for": {
+        "J_min": 1,
+        "domain": "all integers J >= 1"
+      }
+    },
+    "UNIT": {
+      "certificate_helper": "verify_theta_certificate(J, policy)",
+      "limit": {
+        "denominator": 3,
+        "numerator": 8,
+        "text": "8/3"
+      },
+      "lower_bound": "2 * 4^J <= Q_P(J)",
+      "lower_constant": {
+        "denominator": 1,
+        "numerator": 2,
+        "text": "2"
+      },
+      "lower_order_decay": {
+        "decay_fact": "2^J / 4^J = 2^-J -> 0",
+        "limit": {
+          "denominator": 1,
+          "numerator": 0,
+          "text": "0"
+        },
+        "normalized_term": "16(2^-J - 4^-J)",
+        "term": "16(2^J - 1)"
+      },
+      "normalized_ratio": "(8/3)(1 - 4^-J) + 16(2^-J - 4^-J)",
+      "upper_bound": "Q_P(J) <= 32/3 * 4^J",
+      "upper_constant": {
+        "denominator": 3,
+        "numerator": 32,
+        "text": "32/3"
+      },
+      "valid_for": {
+        "J_min": 1,
+        "domain": "all integers J >= 1"
+      }
+    }
+  }
+}
