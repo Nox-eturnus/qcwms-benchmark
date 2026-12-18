@@ -46,7 +46,12 @@ The repository uses synthetic data and simulated circuits. For upstream study
 inputs held outside the repository, the replay preserves their recorded hashes
 and verifies the source files included here.
 
-## Citation and licensing
+## Benchmark data
 
-Companion benchmark data: [10.5281/zenodo.25380661](https://doi.org/10.5281/zenodo.25380661).
-The software archival DOI and project-wide reuse license are pending.
+[Download the dataset ZIP](https://github.com/Nox-eturnus/qcwms-benchmark/releases/download/benchmark-data-v1.0.0/qcwms-benchmark-data-v1.0.0.zip)
+from the benchmark data release. It contains 132 synthetic cases, reference
+fixtures, result tables, and both figures.
+
+## Licensing
+
+The project-wide reuse license is pending.
