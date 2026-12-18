@@ -24,10 +24,22 @@
       "sha256": "1aa82cc3320d30c387399ee510059e98c39a2b9f7cf8ecb3f2f1d1cb894ae30a"
     },
     {
-      "bytes": 2690,
+      "bytes": 1075,
+      "category": "documentation",
+      "path": "LICENSE",
+      "sha256": "d42de7363eb65771c9940b5be4810caac848020520a2f77cd56a09d1c02ed5ca"
+    },
+    {
+      "bytes": 896,
+      "category": "documentation",
+      "path": "LICENSE-DATA.md",
+      "sha256": "7732aeeb9a5d0369bb8e888a609e5fb27a73f635c85371b5a9c28097ef576d40"
+    },
+    {
+      "bytes": 2927,
       "category": "documentation",
       "path": "README.md",
-      "sha256": "b5ab9edbc4c8df985b4847a57d17958da73fc368fa564f3e8ffaf5370c0db388"
+      "sha256": "9ca7841b3929738cf49702192a96e30135c440d2b7b87debb98db7f2544ef002"
     },
     {
       "bytes": 5982,

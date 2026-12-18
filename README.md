@@ -54,4 +54,7 @@ fixtures, result tables, and both figures.
 
 ## Licensing
 
-The project-wide reuse license is pending.
+The project-authored benchmark code and its software documentation are
+available under the [MIT License](LICENSE). The original synthetic case
+data is available under [CC BY 4.0](LICENSE-DATA.md). Dependencies and
+material from other rights holders retain their applicable terms.
